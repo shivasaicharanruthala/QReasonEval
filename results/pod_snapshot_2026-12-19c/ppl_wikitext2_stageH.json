@@ -1,0 +1,16 @@
+{
+  "dataset": "wikitext-2-raw-v1/test",
+  "seqlen": 2048,
+  "edit": null,
+  "ppl": {
+    "bf16": 40.883,
+    "awq3": 77.063,
+    "awq3_cs1": 69.575,
+    "awq3_cs2": 71.939,
+    "gptq3": 92.897,
+    "restore_14-26": 62.962,
+    "restore_1-13": 54.383,
+    "restore_randA": 63.817,
+    "restore_randB": 58.226
+  }
+}

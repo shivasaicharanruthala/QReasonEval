@@ -1,0 +1,14 @@
+{
+  "run": "math_train_r1-distill-qwen-1.5b_awq3-dev_noedit_mp3_s0",
+  "n": 100,
+  "accuracy": 0.66,
+  "mean_tokens": 10333.1,
+  "median_tokens": 3564.0,
+  "accuracy_per_1k_tokens": 0.0639,
+  "hit_cap_rate": 0.22,
+  "finished_thinking_rate": 0.76,
+  "loop_rate": 0.22,
+  "overthinking_error_share_of_errors": 0.2353,
+  "wall_seconds": 875.2,
+  "tokens_per_second": 1180.6
+}

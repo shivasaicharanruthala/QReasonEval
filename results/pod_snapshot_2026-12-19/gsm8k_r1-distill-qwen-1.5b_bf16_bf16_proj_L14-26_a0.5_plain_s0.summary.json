@@ -1,0 +1,14 @@
+{
+  "run": "gsm8k_r1-distill-qwen-1.5b_bf16_bf16_proj_L14-26_a0.5_plain_s0",
+  "n": 1319,
+  "accuracy": 0.8446,
+  "mean_tokens": 1165.8,
+  "median_tokens": 858,
+  "accuracy_per_1k_tokens": 0.7245,
+  "hit_cap_rate": 0.0061,
+  "finished_thinking_rate": 0.9939,
+  "loop_rate": 0.0061,
+  "overthinking_error_share_of_errors": 0.0098,
+  "wall_seconds": 898.7,
+  "tokens_per_second": 1711.0
+}

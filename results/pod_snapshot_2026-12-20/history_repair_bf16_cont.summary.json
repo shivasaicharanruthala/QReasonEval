@@ -1,0 +1,100 @@
+{
+  "cont": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+  "cont_budget": 16384,
+  "seed": 1,
+  "points": [
+    4096,
+    8192
+  ],
+  "wall_seconds": 5738.8,
+  "by_t": {
+    "4096": {
+      "original": {
+        "n": 130,
+        "accuracy": 0.6538,
+        "hit_cap": 0.2077,
+        "kept_chars_share": 1.0
+      },
+      "dedup": {
+        "n": 130,
+        "accuracy": 0.6308,
+        "hit_cap": 0.2154,
+        "kept_chars_share": 0.941
+      },
+      "rand_dedup": {
+        "n": 130,
+        "accuracy": 0.6231,
+        "hit_cap": 0.2154,
+        "kept_chars_share": 0.938
+      },
+      "recheck": {
+        "n": 130,
+        "accuracy": 0.7077,
+        "hit_cap": 0.1308,
+        "kept_chars_share": 0.614
+      },
+      "rand_recheck": {
+        "n": 130,
+        "accuracy": 0.6462,
+        "hit_cap": 0.2231,
+        "kept_chars_share": 0.61
+      },
+      "compressed": {
+        "n": 130,
+        "accuracy": 0.7154,
+        "hit_cap": 0.1538,
+        "kept_chars_share": 0.333
+      },
+      "bf16_clean": {
+        "n": 42,
+        "accuracy": 0.6667,
+        "hit_cap": 0.2143,
+        "kept_chars_share": 1.031
+      }
+    },
+    "8192": {
+      "original": {
+        "n": 120,
+        "accuracy": 0.2917,
+        "hit_cap": 0.5083,
+        "kept_chars_share": 1.0
+      },
+      "dedup": {
+        "n": 120,
+        "accuracy": 0.5,
+        "hit_cap": 0.275,
+        "kept_chars_share": 0.816
+      },
+      "rand_dedup": {
+        "n": 120,
+        "accuracy": 0.3083,
+        "hit_cap": 0.4417,
+        "kept_chars_share": 0.813
+      },
+      "recheck": {
+        "n": 120,
+        "accuracy": 0.5833,
+        "hit_cap": 0.2917,
+        "kept_chars_share": 0.469
+      },
+      "rand_recheck": {
+        "n": 120,
+        "accuracy": 0.4417,
+        "hit_cap": 0.3917,
+        "kept_chars_share": 0.463
+      },
+      "compressed": {
+        "n": 120,
+        "accuracy": 0.575,
+        "hit_cap": 0.225,
+        "kept_chars_share": 0.358
+      },
+      "bf16_clean": {
+        "n": 27,
+        "accuracy": 0.4074,
+        "hit_cap": 0.2222,
+        "kept_chars_share": 0.978
+      }
+    }
+  }
+}

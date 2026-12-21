@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper below."
+title: "QReasonEval: evaluation code and results for 'Stopping Is Not Repairing'"
+authors:
+  - family-names: Ruthala
+    given-names: Shiva Sai Charan
+    affiliation: Independent Researcher
+version: 1.0.0
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/shivasaicharanruthala/QReasonEval"
+preferred-citation:
+  type: article
+  title: "Stopping Is Not Repairing: Diagnosing Quantization-Induced Overthinking in Small Reasoning Models"
+  authors:
+    - family-names: Ruthala
+      given-names: Shiva Sai Charan
+  journal: "arXiv preprint"
+  year: 2026

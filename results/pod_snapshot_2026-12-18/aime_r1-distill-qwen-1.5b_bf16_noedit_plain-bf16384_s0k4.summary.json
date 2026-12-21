@@ -1,0 +1,14 @@
+{
+  "run": "aime_r1-distill-qwen-1.5b_bf16_noedit_plain-bf16384_s0k4",
+  "n": 240,
+  "accuracy": 0.2458,
+  "mean_tokens": 12648.2,
+  "median_tokens": 15223.5,
+  "accuracy_per_1k_tokens": 0.0194,
+  "hit_cap_rate": 0.075,
+  "finished_thinking_rate": 1.0,
+  "loop_rate": 0.0167,
+  "overthinking_error_share_of_errors": 0.0055,
+  "wall_seconds": 1250.0,
+  "tokens_per_second": 2428.4
+}

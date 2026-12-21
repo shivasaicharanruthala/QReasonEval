@@ -1,0 +1,91 @@
+{
+  "awq4": {
+    "lambda": 1.0,
+    "rule": "max accuracy, ties -> fewer tokens",
+    "table": [
+      {
+        "lambda": 0.0,
+        "accuracy": 0.94,
+        "mean_tokens": 3036.3,
+        "hit_cap_rate": 0.0,
+        "n": 100
+      },
+      {
+        "lambda": 0.5,
+        "accuracy": 0.93,
+        "mean_tokens": 2938.3,
+        "hit_cap_rate": 0.01,
+        "n": 100
+      },
+      {
+        "lambda": 1.0,
+        "accuracy": 0.97,
+        "mean_tokens": 2514.0,
+        "hit_cap_rate": 0.0,
+        "n": 100
+      },
+      {
+        "lambda": 2.0,
+        "accuracy": 0.93,
+        "mean_tokens": 3013.9,
+        "hit_cap_rate": 0.01,
+        "n": 100
+      },
+      {
+        "lambda": 3.0,
+        "accuracy": 0.95,
+        "mean_tokens": 2820.2,
+        "hit_cap_rate": 0.01,
+        "n": 100
+      },
+      {
+        "lambda": 4.0,
+        "accuracy": 0.93,
+        "mean_tokens": 2621.1,
+        "hit_cap_rate": 0.01,
+        "n": 100
+      }
+    ]
+  },
+  "awq3": {
+    "lambda": 3.0,
+    "rule": "max accuracy, ties -> fewer tokens",
+    "table": [
+      {
+        "lambda": 0.5,
+        "accuracy": 0.66,
+        "mean_tokens": 12580.1,
+        "hit_cap_rate": 0.29,
+        "n": 100
+      },
+      {
+        "lambda": 1.0,
+        "accuracy": 0.72,
+        "mean_tokens": 10607,
+        "hit_cap_rate": 0.24,
+        "n": 100
+      },
+      {
+        "lambda": 2.0,
+        "accuracy": 0.79,
+        "mean_tokens": 8186.1,
+        "hit_cap_rate": 0.17,
+        "n": 100
+      },
+      {
+        "lambda": 3.0,
+        "accuracy": 0.86,
+        "mean_tokens": 5832.8,
+        "hit_cap_rate": 0.08,
+        "n": 100
+      },
+      {
+        "lambda": 4.0,
+        "accuracy": 0.8,
+        "mean_tokens": 7950.4,
+        "hit_cap_rate": 0.16,
+        "n": 100
+      }
+    ]
+  }
+}

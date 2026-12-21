@@ -1,0 +1,23 @@
+# Analysis, statistics, figures and unit tests (no GPU needed).
+# The exact environment of the generation pods was not frozen. The versions below were recorded in the run
+# notes; the rest are lower bounds known to work with the analysis scripts.
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+pyyaml
+tqdm
+pytest
+
+# Generation and weight edits (GPU). Uncomment to reproduce runs rather than analyses.
+# vllm==0.35.*          # recorded in results/overnight_summary.md
+# transformers>=4.51    # R1-Distill and Qwen3 evaluation
+# torch                 # installed by vllm with a matching CUDA build
+# accelerate
+# datasets
+# huggingface_hub
+# safetensors
+# math-verify
+#
+# Quantized checkpoints are built separately with Quantized-Reasoning-Models in its own environment
+# (torch 2.5.1+cu124, transformers 4.47.1, datasets 3.3.1); see QUANTIZE.md.

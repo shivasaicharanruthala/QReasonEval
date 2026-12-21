@@ -1,0 +1,89 @@
+{
+  "cont": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+  "prefix_source": "bf16",
+  "cont_budget": 16384,
+  "seed": 3,
+  "points": [
+    4096,
+    8192
+  ],
+  "wall_seconds": 1657.7,
+  "by_t": {
+    "4096": {
+      "original": {
+        "n": 42,
+        "accuracy": 0.5952,
+        "hit_cap": 0.2619,
+        "kept_chars_share": 1.0
+      },
+      "dedup": {
+        "n": 42,
+        "accuracy": 0.5714,
+        "hit_cap": 0.1905,
+        "kept_chars_share": 0.978
+      },
+      "rand_dedup": {
+        "n": 42,
+        "accuracy": 0.5714,
+        "hit_cap": 0.2857,
+        "kept_chars_share": 0.975
+      },
+      "recheck": {
+        "n": 42,
+        "accuracy": 0.5714,
+        "hit_cap": 0.1667,
+        "kept_chars_share": 0.789
+      },
+      "rand_recheck": {
+        "n": 42,
+        "accuracy": 0.5,
+        "hit_cap": 0.3095,
+        "kept_chars_share": 0.785
+      },
+      "compressed": {
+        "n": 42,
+        "accuracy": 0.6429,
+        "hit_cap": 0.1667,
+        "kept_chars_share": 0.38
+      }
+    },
+    "8192": {
+      "original": {
+        "n": 27,
+        "accuracy": 0.4444,
+        "hit_cap": 0.2222,
+        "kept_chars_share": 1.0
+      },
+      "dedup": {
+        "n": 27,
+        "accuracy": 0.4815,
+        "hit_cap": 0.1852,
+        "kept_chars_share": 0.967
+      },
+      "rand_dedup": {
+        "n": 27,
+        "accuracy": 0.4074,
+        "hit_cap": 0.2593,
+        "kept_chars_share": 0.964
+      },
+      "recheck": {
+        "n": 27,
+        "accuracy": 0.3704,
+        "hit_cap": 0.3704,
+        "kept_chars_share": 0.742
+      },
+      "rand_recheck": {
+        "n": 27,
+        "accuracy": 0.4074,
+        "hit_cap": 0.2963,
+        "kept_chars_share": 0.74
+      },
+      "compressed": {
+        "n": 27,
+        "accuracy": 0.4074,
+        "hit_cap": 0.2963,
+        "kept_chars_share": 0.436
+      }
+    }
+  }
+}

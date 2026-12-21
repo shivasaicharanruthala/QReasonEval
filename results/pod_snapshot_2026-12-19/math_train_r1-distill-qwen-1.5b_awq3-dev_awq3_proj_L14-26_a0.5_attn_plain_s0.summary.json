@@ -1,0 +1,14 @@
+{
+  "run": "math_train_r1-distill-qwen-1.5b_awq3-dev_awq3_proj_L14-26_a0.5_attn_plain_s0",
+  "n": 100,
+  "accuracy": 0.79,
+  "mean_tokens": 7325.5,
+  "median_tokens": 2726.5,
+  "accuracy_per_1k_tokens": 0.1078,
+  "hit_cap_rate": 0.12,
+  "finished_thinking_rate": 0.86,
+  "loop_rate": 0.12,
+  "overthinking_error_share_of_errors": 0.1905,
+  "wall_seconds": 686.5,
+  "tokens_per_second": 1067.2
+}

@@ -1,0 +1,14 @@
+{
+  "run": "math_train_qwen3-1.7b_awq3-sweep_noedit_plain_s0",
+  "n": 100,
+  "accuracy": 0.56,
+  "mean_tokens": 5317.0,
+  "median_tokens": 5245.0,
+  "accuracy_per_1k_tokens": 0.1053,
+  "hit_cap_rate": 0.38,
+  "finished_thinking_rate": 0.66,
+  "loop_rate": 0.25,
+  "overthinking_error_share_of_errors": 0.25,
+  "wall_seconds": 323.6,
+  "tokens_per_second": 1642.8
+}

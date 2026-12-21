@@ -1,0 +1,14 @@
+{
+  "run": "math500_qwen3-1.7b_awq3_noedit_mp3_s0",
+  "n": 500,
+  "accuracy": 0.426,
+  "mean_tokens": 12717.0,
+  "median_tokens": 6302.0,
+  "accuracy_per_1k_tokens": 0.0335,
+  "hit_cap_rate": 0.262,
+  "finished_thinking_rate": 0.75,
+  "loop_rate": 0.262,
+  "overthinking_error_share_of_errors": 0.0697,
+  "wall_seconds": 13956.6,
+  "tokens_per_second": 455.6
+}

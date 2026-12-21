@@ -1,0 +1,101 @@
+{
+  "cont": "awq3",
+  "cont_path": "/workspace/ckpt/r1d-1.5b-awq-w3g128",
+  "problems": 150,
+  "points": [
+    256,
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "seed": 1,
+  "cap": 32768,
+  "wall_seconds": 18211.7,
+  "by_source": {
+    "awq3": {
+      "256": {
+        "n": 150,
+        "n_continued": 150,
+        "accuracy_all": 0.2533,
+        "accuracy_continued": 0.2533,
+        "hit_cap_continued": 0.64,
+        "mean_cont_tokens": 24354.1
+      },
+      "1024": {
+        "n": 150,
+        "n_continued": 148,
+        "accuracy_all": 0.2933,
+        "accuracy_continued": 0.2838,
+        "hit_cap_continued": 0.6419,
+        "mean_cont_tokens": 22765.6
+      },
+      "2048": {
+        "n": 150,
+        "n_continued": 138,
+        "accuracy_all": 0.2733,
+        "accuracy_continued": 0.2101,
+        "hit_cap_continued": 0.6449,
+        "mean_cont_tokens": 23493.6
+      },
+      "4096": {
+        "n": 150,
+        "n_continued": 130,
+        "accuracy_all": 0.26,
+        "accuracy_continued": 0.1462,
+        "hit_cap_continued": 0.8231,
+        "mean_cont_tokens": 24794.1
+      },
+      "8192": {
+        "n": 150,
+        "n_continued": 120,
+        "accuracy_all": 0.22,
+        "accuracy_continued": 0.0333,
+        "hit_cap_continued": 0.9,
+        "mean_cont_tokens": 23386.6
+      }
+    },
+    "bf16": {
+      "256": {
+        "n": 150,
+        "n_continued": 150,
+        "accuracy_all": 0.2467,
+        "accuracy_continued": 0.2467,
+        "hit_cap_continued": 0.66,
+        "mean_cont_tokens": 24215.8
+      },
+      "1024": {
+        "n": 150,
+        "n_continued": 133,
+        "accuracy_all": 0.5,
+        "accuracy_continued": 0.4361,
+        "hit_cap_continued": 0.5188,
+        "mean_cont_tokens": 18482.2
+      },
+      "2048": {
+        "n": 150,
+        "n_continued": 85,
+        "accuracy_all": 0.6,
+        "accuracy_continued": 0.3059,
+        "hit_cap_continued": 0.6353,
+        "mean_cont_tokens": 21063.5
+      },
+      "4096": {
+        "n": 150,
+        "n_continued": 42,
+        "accuracy_all": 0.74,
+        "accuracy_continued": 0.1429,
+        "hit_cap_continued": 0.6667,
+        "mean_cont_tokens": 22902.2
+      },
+      "8192": {
+        "n": 150,
+        "n_continued": 27,
+        "accuracy_all": 0.8067,
+        "accuracy_continued": 0.1111,
+        "hit_cap_continued": 0.7778,
+        "mean_cont_tokens": 21312.6
+      }
+    }
+  }
+}

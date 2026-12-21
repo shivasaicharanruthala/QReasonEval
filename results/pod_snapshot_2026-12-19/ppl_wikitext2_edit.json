@@ -1,0 +1,16 @@
+{
+  "dataset": "wikitext-2-raw-v1/test",
+  "seqlen": 2048,
+  "edit": [
+    "/workspace/edits/dirs_awq3_marker.pt",
+    "14-26",
+    "0.5"
+  ],
+  "ppl": {
+    "bf16": 43.443,
+    "awq4": 49.442,
+    "awq3": 81.263,
+    "gptq4": 54.787,
+    "gptq3": 99.569
+  }
+}

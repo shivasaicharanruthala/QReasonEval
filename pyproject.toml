@@ -1,0 +1,31 @@
+[project]
+name = "wspaudit"
+version = "0.1.0"
+description = "Budget-matched audit of LLM-written weight edits (Paper 1)"
+requires-python = ">=3.10"
+# torch is installed separately (CPU, ROCm or CUDA build) by the setup scripts.
+dependencies = [
+    "transformers>=5.0",    # 5.x has the qwen3_5 architecture (checked with 5.24.1)
+    "accelerate",
+    "datasets",
+    "huggingface_hub",
+    "safetensors",
+    "numpy",
+    "scipy",
+    "pandas",
+    "pyyaml",
+    "matplotlib",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+gpu = ["vllm"]
+eval = ["lm-eval"]
+dev = ["pytest", "ruff", "ipykernel"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

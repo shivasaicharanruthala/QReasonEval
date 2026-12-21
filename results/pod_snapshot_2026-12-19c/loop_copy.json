@@ -1,0 +1,96 @@
+{
+ "cont_bf16": {
+  "256": {
+   "n_capped": 4,
+   "line_copy_median": 0.0,
+   "line_copy_mean": 0.0,
+   "ngram_copy_median": 0.0,
+   "share_mostly_copied(ngram>=0.5)": 0.0,
+   "share_prefix_already_looping": 0.0,
+   "share_tail_looping": 0.0
+  },
+  "1024": {
+   "n_capped": 8,
+   "line_copy_median": 0.0,
+   "line_copy_mean": 0.0,
+   "ngram_copy_median": 0.0,
+   "share_mostly_copied(ngram>=0.5)": 0.0,
+   "share_prefix_already_looping": 0.0,
+   "share_tail_looping": 0.25
+  },
+  "2048": {
+   "n_capped": 11,
+   "line_copy_median": 0.0,
+   "line_copy_mean": 0.0,
+   "ngram_copy_median": 0.0,
+   "share_mostly_copied(ngram>=0.5)": 0.0,
+   "share_prefix_already_looping": 0.0,
+   "share_tail_looping": 0.545
+  },
+  "4096": {
+   "n_capped": 23,
+   "line_copy_median": 0.0,
+   "line_copy_mean": 0.101,
+   "ngram_copy_median": 0.0,
+   "share_mostly_copied(ngram>=0.5)": 0.13,
+   "share_prefix_already_looping": 0.696,
+   "share_tail_looping": 0.739
+  },
+  "8192": {
+   "n_capped": 51,
+   "line_copy_median": 0.0,
+   "line_copy_mean": 0.195,
+   "ngram_copy_median": 0.0,
+   "share_mostly_copied(ngram>=0.5)": 0.255,
+   "share_prefix_already_looping": 0.824,
+   "share_tail_looping": 0.902
+  }
+ },
+ "cont_awq3": {
+  "256": {
+   "n_capped": 96,
+   "line_copy_median": 0.0,
+   "line_copy_mean": 0.0,
+   "ngram_copy_median": 0.0,
+   "share_mostly_copied(ngram>=0.5)": 0.0,
+   "share_prefix_already_looping": 0.0,
+   "share_tail_looping": 0.969
+  },
+  "1024": {
+   "n_capped": 95,
+   "line_copy_median": 0.0,
+   "line_copy_mean": 0.0,
+   "ngram_copy_median": 0.0,
+   "share_mostly_copied(ngram>=0.5)": 0.0,
+   "share_prefix_already_looping": 0.0,
+   "share_tail_looping": 0.979
+  },
+  "2048": {
+   "n_capped": 89,
+   "line_copy_median": 0.0,
+   "line_copy_mean": 0.01,
+   "ngram_copy_median": 0.0,
+   "share_mostly_copied(ngram>=0.5)": 0.0,
+   "share_prefix_already_looping": 0.0,
+   "share_tail_looping": 0.989
+  },
+  "4096": {
+   "n_capped": 107,
+   "line_copy_median": 0.0,
+   "line_copy_mean": 0.03,
+   "ngram_copy_median": 0.0,
+   "share_mostly_copied(ngram>=0.5)": 0.019,
+   "share_prefix_already_looping": 0.178,
+   "share_tail_looping": 0.991
+  },
+  "8192": {
+   "n_capped": 108,
+   "line_copy_median": 0.0,
+   "line_copy_mean": 0.048,
+   "ngram_copy_median": 0.0,
+   "share_mostly_copied(ngram>=0.5)": 0.037,
+   "share_prefix_already_looping": 0.556,
+   "share_tail_looping": 0.991
+  }
+ }
+}

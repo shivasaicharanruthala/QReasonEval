@@ -1,0 +1,46 @@
+# Models for Paper 1 (weight edits for quantization-induced overthinking).
+# chat_template_kwargs is passed to apply_chat_template; keep it fixed per model, results depend on it.
+# Sampling follows each model card's recommendation. Check licenses before release.
+
+r1-distill-qwen-1.5b:            # anchor model (Meta's "Qwen 1.5B"; confirm against their paper)
+  hf_id: deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
+  chat_template_kwargs: {}
+  think_end: "</think>"
+  temperature: 0.6
+  top_p: 0.95
+
+r1-distill-qwen-7b:              # second size for Paper 1 (same family and sampling as the 1.5B anchor)
+  hf_id: deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+  chat_template_kwargs: {}
+  think_end: "</think>"
+  temperature: 0.6
+  top_p: 0.95
+
+qwen3-4b:
+  hf_id: Qwen/Qwen3-4B
+  chat_template_kwargs: {enable_thinking: true}
+  think_end: "</think>"
+  temperature: 0.6
+  top_p: 0.95
+
+qwen3-8b:
+  hf_id: Qwen/Qwen3-8B
+  chat_template_kwargs: {enable_thinking: true}
+  think_end: "</think>"
+  temperature: 0.6
+  top_p: 0.95
+
+# Kept from the starter kit (earlier WSP work; hybrid architecture, not used in Paper 1)
+qwen3.5-0.8b:
+  hf_id: Qwen/Qwen3.5-0.8B
+  chat_template_kwargs: {enable_thinking: true}
+  think_end: "</think>"
+  temperature: 0.6
+  top_p: 0.95
+
+qwen3-1.7b:                      # second family for Paper 1 (reviewer check); thinking mode, model-card sampling
+  hf_id: Qwen/Qwen3-1.7B
+  chat_template_kwargs: {enable_thinking: true}
+  think_end: "</think>"
+  temperature: 0.6
+  top_p: 0.95

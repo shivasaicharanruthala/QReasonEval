@@ -1,0 +1,16 @@
+{
+  "dataset": "/workspace/wsp-audit/results/math500_r1-distill-qwen-1.5b_bf16_noedit_plain_s0.jsonl",
+  "seqlen": 2048,
+  "edit": null,
+  "ppl": {
+    "bf16": 1.534,
+    "awq3": 1.711,
+    "awq3_cs1": 1.702,
+    "awq3_cs2": 1.7,
+    "gptq3": 1.617,
+    "restore_14-26": 1.624,
+    "restore_1-13": 1.618,
+    "restore_randA": 1.616,
+    "restore_randB": 1.615
+  }
+}

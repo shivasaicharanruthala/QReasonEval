@@ -1,0 +1,81 @@
+{
+  "margin_points": 3.0,
+  "method": "paired TOST on per-problem accuracy (3 samples), t-based; bootstrap 90% CI as check",
+  "results": [
+    {
+      "comparison": "AWQ-3 edit vs 8k budget",
+      "n": 500,
+      "diff": -1.27,
+      "ci90": [
+        -3.57,
+        1.04
+      ],
+      "ci90_boot": [
+        -3.53,
+        1.07
+      ],
+      "p_tost": 0.1082,
+      "equivalent_within_3": false
+    },
+    {
+      "comparison": "AWQ-3 edit+8k vs 8k budget",
+      "n": 500,
+      "diff": -0.53,
+      "ci90": [
+        -2.85,
+        1.78
+      ],
+      "ci90_boot": [
+        -2.87,
+        1.8
+      ],
+      "p_tost": 0.04,
+      "equivalent_within_3": true
+    },
+    {
+      "comparison": "BF16 8k budget vs no fix",
+      "n": 500,
+      "diff": -1.0,
+      "ci90": [
+        -2.34,
+        0.34
+      ],
+      "ci90_boot": [
+        -2.33,
+        0.33
+      ],
+      "p_tost": 0.0071,
+      "equivalent_within_3": true
+    },
+    {
+      "comparison": "BF16 edit vs no fix",
+      "n": 500,
+      "diff": -3.13,
+      "ci90": [
+        -4.83,
+        -1.43
+      ],
+      "ci90_boot": [
+        -4.87,
+        -1.47
+      ],
+      "p_tost": 0.5514,
+      "equivalent_within_3": false
+    },
+    {
+      "comparison": "BF16 edit vs 8k budget",
+      "n": 500,
+      "diff": -2.13,
+      "ci90": [
+        -3.79,
+        -0.48
+      ],
+      "ci90_boot": [
+        -3.8,
+        -0.53
+      ],
+      "p_tost": 0.194,
+      "equivalent_within_3": false
+    }
+  ]
+}

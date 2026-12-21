@@ -1,0 +1,56 @@
+{
+  "cont": "/workspace/ckpt/r1d-1.5b-awq-w3g128",
+  "prefix_source": "awq3",
+  "cont_budget": 16384,
+  "seed": 1,
+  "points": [
+    8192
+  ],
+  "wall_seconds": 6187.1,
+  "by_t": {
+    "8192": {
+      "original": {
+        "n": 120,
+        "accuracy": 0.0583,
+        "hit_cap": 0.9083,
+        "kept_chars_share": 1.0
+      },
+      "dedup": {
+        "n": 120,
+        "accuracy": 0.0667,
+        "hit_cap": 0.8833,
+        "kept_chars_share": 0.816
+      },
+      "rand_dedup": {
+        "n": 120,
+        "accuracy": 0.05,
+        "hit_cap": 0.9083,
+        "kept_chars_share": 0.814
+      },
+      "recheck": {
+        "n": 120,
+        "accuracy": 0.2583,
+        "hit_cap": 0.6333,
+        "kept_chars_share": 0.469
+      },
+      "rand_recheck": {
+        "n": 120,
+        "accuracy": 0.0833,
+        "hit_cap": 0.8833,
+        "kept_chars_share": 0.457
+      },
+      "compressed": {
+        "n": 120,
+        "accuracy": 0.1667,
+        "hit_cap": 0.775,
+        "kept_chars_share": 0.358
+      },
+      "bf16_clean": {
+        "n": 27,
+        "accuracy": 0.037,
+        "hit_cap": 0.9259,
+        "kept_chars_share": 0.978
+      }
+    }
+  }
+}

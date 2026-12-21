@@ -1,0 +1,14 @@
+{
+  "run": "aime_r1-distill-qwen-1.5b_gptq3_noedit_plain-loopstop_s0k4",
+  "n": 240,
+  "accuracy": 0.0958,
+  "mean_tokens": 11777.3,
+  "median_tokens": 11086.5,
+  "accuracy_per_1k_tokens": 0.0081,
+  "hit_cap_rate": 0.1625,
+  "finished_thinking_rate": 1.0,
+  "loop_rate": 0.0875,
+  "overthinking_error_share_of_errors": 0.0783,
+  "wall_seconds": 1541.7,
+  "tokens_per_second": 1833.4
+}

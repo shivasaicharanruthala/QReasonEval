@@ -1,0 +1,14 @@
+{
+  "run": "math500_r1-distill-qwen-1.5b_gptq4_noedit_plain_s0",
+  "n": 500,
+  "accuracy": 0.826,
+  "mean_tokens": 6234.1,
+  "median_tokens": 2884.0,
+  "accuracy_per_1k_tokens": 0.1325,
+  "hit_cap_rate": 0.056,
+  "finished_thinking_rate": 0.946,
+  "loop_rate": 0.042,
+  "overthinking_error_share_of_errors": 0.046,
+  "wall_seconds": 1274.4,
+  "tokens_per_second": 2445.8
+}

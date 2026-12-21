@@ -1,0 +1,20 @@
+Data, results and figures in this repository are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Shiva Sai Charan Ruthala
+
+This covers:
+  - data/            (per-problem evaluation records)
+  - results/         (run summaries, statistics and analysis outputs)
+  - figures produced by scripts/make_figures.py and the figures in paper/figures/
+  - analysis/paper_analysis.ipynb outputs
+
+You may share and adapt this material for any purpose, including commercially, provided you give
+appropriate credit (cite the paper or this repository; see CITATION.cff), link to the license and
+indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by/4.0/
+
+Source code in this repository is licensed separately under the MIT License (see LICENSE).
+Benchmarks (MATH, GSM8K, AIME) and models are not included and keep their own licenses.

@@ -1,0 +1,101 @@
+{
+  "cont": "bf16",
+  "cont_path": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+  "problems": 150,
+  "points": [
+    256,
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "seed": 1,
+  "cap": 32768,
+  "wall_seconds": 4744.5,
+  "by_source": {
+    "awq3": {
+      "256": {
+        "n": 150,
+        "n_continued": 150,
+        "accuracy_all": 0.8333,
+        "accuracy_continued": 0.8333,
+        "hit_cap_continued": 0.0267,
+        "mean_cont_tokens": 5640.0
+      },
+      "1024": {
+        "n": 150,
+        "n_continued": 148,
+        "accuracy_all": 0.7933,
+        "accuracy_continued": 0.7905,
+        "hit_cap_continued": 0.0541,
+        "mean_cont_tokens": 6291.6
+      },
+      "2048": {
+        "n": 150,
+        "n_continued": 138,
+        "accuracy_all": 0.7733,
+        "accuracy_continued": 0.7536,
+        "hit_cap_continued": 0.0797,
+        "mean_cont_tokens": 6986.9
+      },
+      "4096": {
+        "n": 150,
+        "n_continued": 130,
+        "accuracy_all": 0.6867,
+        "accuracy_continued": 0.6385,
+        "hit_cap_continued": 0.1769,
+        "mean_cont_tokens": 9732.4
+      },
+      "8192": {
+        "n": 150,
+        "n_continued": 120,
+        "accuracy_all": 0.44,
+        "accuracy_continued": 0.3083,
+        "hit_cap_continued": 0.425,
+        "mean_cont_tokens": 14061.2
+      }
+    },
+    "bf16": {
+      "256": {
+        "n": 150,
+        "n_continued": 150,
+        "accuracy_all": 0.8467,
+        "accuracy_continued": 0.8467,
+        "hit_cap_continued": 0.0267,
+        "mean_cont_tokens": 5632.0
+      },
+      "1024": {
+        "n": 150,
+        "n_continued": 133,
+        "accuracy_all": 0.8467,
+        "accuracy_continued": 0.8271,
+        "hit_cap_continued": 0.0376,
+        "mean_cont_tokens": 5209.8
+      },
+      "2048": {
+        "n": 150,
+        "n_continued": 85,
+        "accuracy_all": 0.8467,
+        "accuracy_continued": 0.7412,
+        "hit_cap_continued": 0.0588,
+        "mean_cont_tokens": 7443.0
+      },
+      "4096": {
+        "n": 150,
+        "n_continued": 42,
+        "accuracy_all": 0.8467,
+        "accuracy_continued": 0.5238,
+        "hit_cap_continued": 0.1429,
+        "mean_cont_tokens": 11965.2
+      },
+      "8192": {
+        "n": 150,
+        "n_continued": 27,
+        "accuracy_all": 0.8467,
+        "accuracy_continued": 0.3333,
+        "hit_cap_continued": 0.1111,
+        "mean_cont_tokens": 9890.1
+      }
+    }
+  }
+}

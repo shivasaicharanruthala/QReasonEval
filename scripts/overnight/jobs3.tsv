@@ -1,0 +1,2 @@
+wait_solo	-	main	until grep -q "worker finished" /workspace/queue2/status.log; do sleep 60; done
+ppl	-	main	python /workspace/wsp-audit/scripts/ppl.py --out /workspace/wsp-audit/results/ppl_wikitext2.json --name bf16 deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B --name awq4 /workspace/ckpt/r1d-1.5b-awq-w4g128 --name awq3 /workspace/ckpt/r1d-1.5b-awq-w3g128 --name awq2 /workspace/ckpt/r1d-1.5b-awq-w2g128 --name gptq4 /workspace/ckpt/r1d-1.5b-gptq-w4g128 --name gptq3 /workspace/ckpt/r1d-1.5b-gptq-w3g128

@@ -1,0 +1,14 @@
+{
+  "run": "math500_r1-distill-qwen-1.5b_awq3_noedit_plain-bf6144_s0",
+  "n": 500,
+  "accuracy": 0.648,
+  "mean_tokens": 5779.4,
+  "median_tokens": 6432.0,
+  "accuracy_per_1k_tokens": 0.1121,
+  "hit_cap_rate": 0.118,
+  "finished_thinking_rate": 1.0,
+  "loop_rate": 0.052,
+  "overthinking_error_share_of_errors": 0.0284,
+  "wall_seconds": 556.0,
+  "tokens_per_second": 5197.3
+}

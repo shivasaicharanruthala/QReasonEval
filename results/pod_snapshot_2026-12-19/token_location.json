@@ -1,0 +1,82 @@
+{
+  "awq3_none": {
+    "n": 500,
+    "share_with_correct_intermediate": 0.422,
+    "acc_when_correct_was_reached": 0.645,
+    "mean_tokens_before_first_correct": 3748,
+    "mean_tokens_after_first_correct": 9591,
+    "share_of_all_thinking_after_first_correct": 0.173
+  },
+  "awq3_penalty": {
+    "n": 500,
+    "share_with_correct_intermediate": 0.582,
+    "acc_when_correct_was_reached": 0.911,
+    "mean_tokens_before_first_correct": 2836,
+    "mean_tokens_after_first_correct": 2267,
+    "share_of_all_thinking_after_first_correct": 0.105
+  },
+  "awq3_bf3k": {
+    "n": 500,
+    "share_with_correct_intermediate": 0.238,
+    "acc_when_correct_was_reached": 0.933,
+    "mean_tokens_before_first_correct": 1694,
+    "mean_tokens_after_first_correct": 426,
+    "share_of_all_thinking_after_first_correct": 0.036
+  },
+  "awq3_bf8k": {
+    "n": 500,
+    "share_with_correct_intermediate": 0.372,
+    "acc_when_correct_was_reached": 0.978,
+    "mean_tokens_before_first_correct": 2852,
+    "mean_tokens_after_first_correct": 1390,
+    "share_of_all_thinking_after_first_correct": 0.078
+  },
+  "awq3_edit": {
+    "n": 500,
+    "share_with_correct_intermediate": 0.626,
+    "acc_when_correct_was_reached": 0.99,
+    "mean_tokens_before_first_correct": 1443,
+    "mean_tokens_after_first_correct": 67,
+    "share_of_all_thinking_after_first_correct": 0.006
+  },
+  "awq3_edit+bf8k": {
+    "n": 500,
+    "share_with_correct_intermediate": 0.628,
+    "acc_when_correct_was_reached": 0.997,
+    "mean_tokens_before_first_correct": 1342,
+    "mean_tokens_after_first_correct": 41,
+    "share_of_all_thinking_after_first_correct": 0.009
+  },
+  "bf16_none": {
+    "n": 500,
+    "share_with_correct_intermediate": 0.864,
+    "acc_when_correct_was_reached": 0.986,
+    "mean_tokens_before_first_correct": 3103,
+    "mean_tokens_after_first_correct": 360,
+    "share_of_all_thinking_after_first_correct": 0.061
+  },
+  "bf16_edit": {
+    "n": 500,
+    "share_with_correct_intermediate": 0.82,
+    "acc_when_correct_was_reached": 0.99,
+    "mean_tokens_before_first_correct": 1464,
+    "mean_tokens_after_first_correct": 101,
+    "share_of_all_thinking_after_first_correct": 0.029
+  },
+  "bf16_bf3k": {
+    "n": 500,
+    "share_with_correct_intermediate": 0.594,
+    "acc_when_correct_was_reached": 0.896,
+    "mean_tokens_before_first_correct": 1588,
+    "mean_tokens_after_first_correct": 109,
+    "share_of_all_thinking_after_first_correct": 0.029
+  },
+  "bf16_bf8k": {
+    "n": 500,
+    "share_with_correct_intermediate": 0.802,
+    "acc_when_correct_was_reached": 0.978,
+    "mean_tokens_before_first_correct": 2360,
+    "mean_tokens_after_first_correct": 170,
+    "share_of_all_thinking_after_first_correct": 0.039
+  }
+}

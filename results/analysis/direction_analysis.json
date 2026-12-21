@@ -1,0 +1,439 @@
+{
+ "layers": "14-26",
+ "similarity": {
+  "awq3 vs bf16": {
+   "mean": 0.895,
+   "min": 0.882,
+   "max": 0.908
+  },
+  "awq3 vs shuffled_bal": {
+   "mean": 0.258,
+   "min": 0.163,
+   "max": 0.347
+  },
+  "awq3 vs random": {
+   "mean": 0.011,
+   "min": -0.036,
+   "max": 0.065
+  },
+  "bf16 vs shuffled_bal": {
+   "mean": 0.211,
+   "min": 0.128,
+   "max": 0.295
+  },
+  "bf16 vs random": {
+   "mean": 0.01,
+   "min": -0.039,
+   "max": 0.056
+  },
+  "shuffled_bal vs random": {
+   "mean": -0.007,
+   "min": -0.053,
+   "max": 0.037
+  }
+ },
+ "logit_lens_of": "awq3",
+ "raised_by_direction": [
+  [
+   " perhaps",
+   12.67
+  ],
+  [
+   " but",
+   12.12
+  ],
+  [
+   " maybe",
+   11.76
+  ],
+  [
+   " let",
+   9.92
+  ],
+  [
+   " if",
+   9.23
+  ],
+  [
+   " suppose",
+   9.18
+  ],
+  [
+   " think",
+   8.91
+  ],
+  [
+   " although",
+   8.63
+  ],
+  [
+   " though",
+   8.61
+  ],
+  [
+   " so",
+   8.36
+  ],
+  [
+   " no",
+   8.11
+  ],
+  [
+   " wait",
+   8.01
+  ],
+  [
+   "但是",
+   7.87
+  ],
+  [
+   " sometimes",
+   7.83
+  ],
+  [
+   " since",
+   7.76
+  ],
+  [
+   " why",
+   7.71
+  ],
+  [
+   " however",
+   7.71
+  ],
+  [
+   " unless",
+   7.68
+  ],
+  [
+   " alternatively",
+   7.64
+  ],
+  [
+   " I",
+   7.59
+  ],
+  [
+   " yet",
+   7.48
+  ],
+  [
+   " another",
+   7.39
+  ],
+  [
+   " actually",
+   7.35
+  ],
+  [
+   " just",
+   7.01
+  ],
+  [
+   " what",
+   7.01
+  ]
+ ],
+ "lowered_by_direction": [
+  [
+   " Them",
+   -6.23
+  ],
+  [
+   "的",
+   -5.63
+  ],
+  [
+   " Afterwards",
+   -5.36
+  ],
+  [
+   "/Add",
+   -5.01
+  ],
+  [
+   " Anything",
+   -4.69
+  ],
+  [
+   " Demo",
+   -4.47
+  ],
+  [
+   "成",
+   -4.43
+  ],
+  [
+   "和",
+   -4.38
+  ],
+  [
+   " resembled",
+   -4.29
+  ],
+  [
+   "alborg",
+   -4.2
+  ],
+  [
+   "利",
+   -4.18
+  ],
+  [
+   " requisite",
+   -4.17
+  ],
+  [
+   "ite",
+   -4.15
+  ],
+  [
+   "的人",
+   -4.11
+  ],
+  [
+   ".Find",
+   -4.07
+  ],
+  [
+   " Rough",
+   -4.01
+  ],
+  [
+   "solid",
+   -3.98
+  ],
+  [
+   "的地",
+   -3.97
+  ],
+  [
+   " Ones",
+   -3.93
+  ],
+  [
+   " requis",
+   -3.89
+  ],
+  [
+   "selection",
+   -3.88
+  ],
+  [
+   "的第一",
+   -3.87
+  ],
+  [
+   ",number",
+   -3.87
+  ],
+  [
+   " Sweep",
+   -3.86
+  ],
+  [
+   "ire",
+   -3.85
+  ]
+ ],
+ "probe_tokens": {
+  "perhaps": {
+   "z": 5.62,
+   "rank_from_top": 87,
+   "percentile": 99.94
+  },
+  "maybe": {
+   "z": 4.83,
+   "rank_from_top": 161,
+   "percentile": 99.89
+  },
+  "wait": {
+   "z": 3.04,
+   "rank_from_top": 1112,
+   "percentile": 99.27
+  },
+  "Wait": {
+   "z": 4.26,
+   "rank_from_top": 295,
+   "percentile": 99.81
+  },
+  "actually": {
+   "z": 0.9,
+   "rank_from_top": 23658,
+   "percentile": 84.43
+  },
+  "hold": {
+   "z": 1.96,
+   "rank_from_top": 5134,
+   "percentile": 96.62
+  },
+  "Hmm": {
+   "z": 4.26,
+   "rank_from_top": 296,
+   "percentile": 99.81
+  },
+  "Alternatively": {
+   "z": 3.64,
+   "rank_from_top": 536,
+   "percentile": 99.65
+  },
+  "However": {
+   "z": 4.57,
+   "rank_from_top": 216,
+   "percentile": 99.86
+  },
+  "however": {
+   "z": 3.82,
+   "rank_from_top": 455,
+   "percentile": 99.7
+  },
+  "instead": {
+   "z": 0.62,
+   "rank_from_top": 34064,
+   "percentile": 77.58
+  },
+  "Instead": {
+   "z": 1.98,
+   "rank_from_top": 4984,
+   "percentile": 96.72
+  },
+  "But": {
+   "z": 5.9,
+   "rank_from_top": 71,
+   "percentile": 99.95
+  },
+  "but": {
+   "z": 6.86,
+   "rank_from_top": 27,
+   "percentile": 99.98
+  },
+  "though": {
+   "z": 4.32,
+   "rank_from_top": 275,
+   "percentile": 99.82
+  },
+  "although": {
+   "z": 3.64,
+   "rank_from_top": 538,
+   "percentile": 99.65
+  },
+  "yet": {
+   "z": 1.95,
+   "rank_from_top": 5184,
+   "percentile": 96.59
+  },
+  "rather": {
+   "z": 0.12,
+   "rank_from_top": 60810,
+   "percentile": 59.98
+  },
+  "unless": {
+   "z": 1.3,
+   "rank_from_top": 13334,
+   "percentile": 91.22
+  },
+  "otherwise": {
+   "z": 1.57,
+   "rank_from_top": 9129,
+   "percentile": 93.99
+  },
+  "still": {
+   "z": 0.52,
+   "rank_from_top": 38363,
+   "percentile": 74.75
+  },
+  "Or": {
+   "z": 1.45,
+   "rank_from_top": 10757,
+   "percentile": 92.92
+  },
+  "or": {
+   "z": 2.06,
+   "rank_from_top": 4388,
+   "percentile": 97.11
+  },
+  "either": {
+   "z": -1.35,
+   "rank_from_top": 140767,
+   "percentile": 7.35
+  },
+  "whether": {
+   "z": 2.37,
+   "rank_from_top": 2783,
+   "percentile": 98.17
+  },
+  "possibly": {
+   "z": 1.41,
+   "rank_from_top": 11429,
+   "percentile": 92.48
+  },
+  "might": {
+   "z": 0.57,
+   "rank_from_top": 36330,
+   "percentile": 76.09
+  },
+  "could": {
+   "z": 2.31,
+   "rank_from_top": 3006,
+   "percentile": 98.02
+  },
+  "another": {
+   "z": 2.67,
+   "rank_from_top": 1801,
+   "percentile": 98.81
+  },
+  "different": {
+   "z": 0.57,
+   "rank_from_top": 36250,
+   "percentile": 76.14
+  },
+  "retry": {
+   "z": 0.7,
+   "rank_from_top": 30501,
+   "percentile": 79.93
+  },
+  "wrong": {
+   "z": -0.05,
+   "rank_from_top": 74447,
+   "percentile": 51.0
+  },
+  "error": {
+   "z": 0.61,
+   "rank_from_top": 34616,
+   "percentile": 77.22
+  },
+  "incorrect": {
+   "z": 0.73,
+   "rank_from_top": 29530,
+   "percentile": 80.56
+  },
+  "</think>": {
+   "z": 1.19,
+   "rank_from_top": 15600,
+   "percentile": 89.73
+  },
+  " So": {
+   "z": 4.3,
+   "rank_from_top": 281,
+   "percentile": 99.82
+  },
+  " Therefore": {
+   "z": 2.26,
+   "rank_from_top": 3276,
+   "percentile": 97.84
+  },
+  " Final": {
+   "z": 0.19,
+   "rank_from_top": 56341,
+   "percentile": 62.92
+  },
+  "**": {
+   "z": 0.16,
+   "rank_from_top": 58285,
+   "percentile": 61.64
+  }
+ },
+ "marker_mean_z": 2.345,
+ "n_markers_single_token": 34
+}

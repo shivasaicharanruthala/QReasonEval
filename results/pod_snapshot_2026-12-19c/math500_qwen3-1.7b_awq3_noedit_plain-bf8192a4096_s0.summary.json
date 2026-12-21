@@ -1,0 +1,14 @@
+{
+  "run": "math500_qwen3-1.7b_awq3_noedit_plain-bf8192a4096_s0",
+  "n": 500,
+  "accuracy": 0.476,
+  "mean_tokens": 7211.0,
+  "median_tokens": 8604.5,
+  "accuracy_per_1k_tokens": 0.066,
+  "hit_cap_rate": 0.11,
+  "finished_thinking_rate": 1.0,
+  "loop_rate": 0.098,
+  "overthinking_error_share_of_errors": 0.0458,
+  "wall_seconds": 2814.4,
+  "tokens_per_second": 1281.1
+}

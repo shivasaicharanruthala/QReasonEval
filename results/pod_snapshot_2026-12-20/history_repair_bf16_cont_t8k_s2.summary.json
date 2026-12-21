@@ -1,0 +1,56 @@
+{
+  "cont": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+  "prefix_source": "awq3",
+  "cont_budget": 16384,
+  "seed": 2,
+  "points": [
+    8192
+  ],
+  "wall_seconds": 3399.6,
+  "by_t": {
+    "8192": {
+      "original": {
+        "n": 120,
+        "accuracy": 0.325,
+        "hit_cap": 0.475,
+        "kept_chars_share": 1.0
+      },
+      "dedup": {
+        "n": 120,
+        "accuracy": 0.55,
+        "hit_cap": 0.225,
+        "kept_chars_share": 0.816
+      },
+      "rand_dedup": {
+        "n": 120,
+        "accuracy": 0.3583,
+        "hit_cap": 0.4583,
+        "kept_chars_share": 0.814
+      },
+      "recheck": {
+        "n": 120,
+        "accuracy": 0.5583,
+        "hit_cap": 0.2917,
+        "kept_chars_share": 0.469
+      },
+      "rand_recheck": {
+        "n": 120,
+        "accuracy": 0.475,
+        "hit_cap": 0.3667,
+        "kept_chars_share": 0.457
+      },
+      "compressed": {
+        "n": 120,
+        "accuracy": 0.5917,
+        "hit_cap": 0.1917,
+        "kept_chars_share": 0.358
+      },
+      "bf16_clean": {
+        "n": 27,
+        "accuracy": 0.3704,
+        "hit_cap": 0.3704,
+        "kept_chars_share": 0.978
+      }
+    }
+  }
+}

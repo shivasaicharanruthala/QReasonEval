@@ -1,0 +1,215 @@
+{
+  "traces": "/workspace/wsp-audit/results/math500_r1-distill-qwen-1.5b_bf16_noedit_plain_s0.jsonl",
+  "results": {
+    "bf16": {
+      "before": {
+        "n_points": 1352,
+        "n_traces": 18,
+        "mean_log10_p_stop": -9.692,
+        "median_log10_p_stop": -9.68,
+        "mean_max_log10_p_stop_per_trace": -7.392,
+        "share_traces_max_p_stop_over_0.01": 0.0,
+        "share_traces_max_p_stop_over_0.1": 0.0,
+        "mean_proj": 68.995,
+        "mean_log10_p_marker": -6.581,
+        "mean_p_marker": 0.0
+      },
+      "after": {
+        "n_points": 561,
+        "n_traces": 18,
+        "mean_log10_p_stop": -9.42,
+        "median_log10_p_stop": -9.537,
+        "mean_max_log10_p_stop_per_trace": -3.508,
+        "share_traces_max_p_stop_over_0.01": 0.5,
+        "share_traces_max_p_stop_over_0.1": 0.5,
+        "mean_proj": 78.447,
+        "mean_log10_p_marker": -6.383,
+        "mean_p_marker": 0.0
+      },
+      "loop": {
+        "n_points": 729,
+        "n_traces": 10,
+        "mean_log10_p_stop": -8.182,
+        "median_log10_p_stop": -7.791,
+        "mean_max_log10_p_stop_per_trace": -6.567,
+        "share_traces_max_p_stop_over_0.01": 0.0,
+        "share_traces_max_p_stop_over_0.1": 0.0,
+        "mean_proj": 80.602,
+        "mean_log10_p_marker": -5.295,
+        "mean_p_marker": 0.0
+      },
+      "n_traces_used": {
+        "with_correct": 18,
+        "capped": 11
+      }
+    },
+    "bf16+edit": {
+      "before": {
+        "n_points": 1352,
+        "n_traces": 18,
+        "mean_log10_p_stop": -9.638,
+        "median_log10_p_stop": -9.595,
+        "mean_max_log10_p_stop_per_trace": -7.179,
+        "share_traces_max_p_stop_over_0.01": 0.0,
+        "share_traces_max_p_stop_over_0.1": 0.0,
+        "mean_proj": 42.622,
+        "mean_log10_p_marker": -7.284,
+        "mean_p_marker": 0.0
+      },
+      "after": {
+        "n_points": 561,
+        "n_traces": 18,
+        "mean_log10_p_stop": -9.282,
+        "median_log10_p_stop": -9.311,
+        "mean_max_log10_p_stop_per_trace": -3.337,
+        "share_traces_max_p_stop_over_0.01": 0.5,
+        "share_traces_max_p_stop_over_0.1": 0.5,
+        "mean_proj": 47.551,
+        "mean_log10_p_marker": -7.05,
+        "mean_p_marker": 0.0
+      },
+      "loop": {
+        "n_points": 729,
+        "n_traces": 10,
+        "mean_log10_p_stop": -7.87,
+        "median_log10_p_stop": -7.534,
+        "mean_max_log10_p_stop_per_trace": -5.889,
+        "share_traces_max_p_stop_over_0.01": 0.0,
+        "share_traces_max_p_stop_over_0.1": 0.0,
+        "mean_proj": 46.249,
+        "mean_log10_p_marker": -5.53,
+        "mean_p_marker": 0.0
+      },
+      "n_traces_used": {
+        "with_correct": 18,
+        "capped": 11
+      }
+    },
+    "awq3": {
+      "before": {
+        "n_points": 1352,
+        "n_traces": 18,
+        "mean_log10_p_stop": -9.143,
+        "median_log10_p_stop": -9.154,
+        "mean_max_log10_p_stop_per_trace": -7.195,
+        "share_traces_max_p_stop_over_0.01": 0.0,
+        "share_traces_max_p_stop_over_0.1": 0.0,
+        "mean_proj": 67.169,
+        "mean_log10_p_marker": -5.748,
+        "mean_p_marker": 0.0
+      },
+      "after": {
+        "n_points": 561,
+        "n_traces": 18,
+        "mean_log10_p_stop": -8.879,
+        "median_log10_p_stop": -9.012,
+        "mean_max_log10_p_stop_per_trace": -3.309,
+        "share_traces_max_p_stop_over_0.01": 0.5,
+        "share_traces_max_p_stop_over_0.1": 0.5,
+        "mean_proj": 75.669,
+        "mean_log10_p_marker": -5.646,
+        "mean_p_marker": 0.0
+      },
+      "loop": {
+        "n_points": 729,
+        "n_traces": 10,
+        "mean_log10_p_stop": -7.975,
+        "median_log10_p_stop": -7.916,
+        "mean_max_log10_p_stop_per_trace": -6.665,
+        "share_traces_max_p_stop_over_0.01": 0.0,
+        "share_traces_max_p_stop_over_0.1": 0.0,
+        "mean_proj": 71.596,
+        "mean_log10_p_marker": -4.556,
+        "mean_p_marker": 0.0001
+      },
+      "n_traces_used": {
+        "with_correct": 18,
+        "capped": 11
+      }
+    },
+    "awq3+edit": {
+      "before": {
+        "n_points": 1352,
+        "n_traces": 18,
+        "mean_log10_p_stop": -8.936,
+        "median_log10_p_stop": -8.949,
+        "mean_max_log10_p_stop_per_trace": -6.801,
+        "share_traces_max_p_stop_over_0.01": 0.0,
+        "share_traces_max_p_stop_over_0.1": 0.0,
+        "mean_proj": 40.063,
+        "mean_log10_p_marker": -6.555,
+        "mean_p_marker": 0.0
+      },
+      "after": {
+        "n_points": 561,
+        "n_traces": 18,
+        "mean_log10_p_stop": -8.565,
+        "median_log10_p_stop": -8.704,
+        "mean_max_log10_p_stop_per_trace": -3.055,
+        "share_traces_max_p_stop_over_0.01": 0.5,
+        "share_traces_max_p_stop_over_0.1": 0.5,
+        "mean_proj": 44.112,
+        "mean_log10_p_marker": -6.428,
+        "mean_p_marker": 0.0
+      },
+      "loop": {
+        "n_points": 729,
+        "n_traces": 10,
+        "mean_log10_p_stop": -7.515,
+        "median_log10_p_stop": -7.285,
+        "mean_max_log10_p_stop_per_trace": -5.875,
+        "share_traces_max_p_stop_over_0.01": 0.0,
+        "share_traces_max_p_stop_over_0.1": 0.0,
+        "mean_proj": 39.636,
+        "mean_log10_p_marker": -4.983,
+        "mean_p_marker": 0.0001
+      },
+      "n_traces_used": {
+        "with_correct": 18,
+        "capped": 11
+      }
+    },
+    "gptq3": {
+      "before": {
+        "n_points": 1352,
+        "n_traces": 18,
+        "mean_log10_p_stop": -9.451,
+        "median_log10_p_stop": -9.476,
+        "mean_max_log10_p_stop_per_trace": -7.173,
+        "share_traces_max_p_stop_over_0.01": 0.0,
+        "share_traces_max_p_stop_over_0.1": 0.0,
+        "mean_proj": 69.039,
+        "mean_log10_p_marker": -6.39,
+        "mean_p_marker": 0.0
+      },
+      "after": {
+        "n_points": 561,
+        "n_traces": 18,
+        "mean_log10_p_stop": -9.116,
+        "median_log10_p_stop": -9.33,
+        "mean_max_log10_p_stop_per_trace": -3.329,
+        "share_traces_max_p_stop_over_0.01": 0.5,
+        "share_traces_max_p_stop_over_0.1": 0.5,
+        "mean_proj": 77.677,
+        "mean_log10_p_marker": -6.232,
+        "mean_p_marker": 0.0
+      },
+      "loop": {
+        "n_points": 729,
+        "n_traces": 10,
+        "mean_log10_p_stop": -8.217,
+        "median_log10_p_stop": -7.927,
+        "mean_max_log10_p_stop_per_trace": -6.702,
+        "share_traces_max_p_stop_over_0.01": 0.0,
+        "share_traces_max_p_stop_over_0.1": 0.0,
+        "mean_proj": 76.666,
+        "mean_log10_p_marker": -5.238,
+        "mean_p_marker": 0.0
+      },
+      "n_traces_used": {
+        "with_correct": 18,
+        "capped": 11
+      }
+    }
+  }
+}

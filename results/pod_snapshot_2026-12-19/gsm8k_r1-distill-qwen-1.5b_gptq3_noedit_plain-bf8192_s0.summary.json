@@ -1,0 +1,14 @@
+{
+  "run": "gsm8k_r1-distill-qwen-1.5b_gptq3_noedit_plain-bf8192_s0",
+  "n": 1319,
+  "accuracy": 0.7809,
+  "mean_tokens": 2540.7,
+  "median_tokens": 1532,
+  "accuracy_per_1k_tokens": 0.3074,
+  "hit_cap_rate": 0.0227,
+  "finished_thinking_rate": 1.0,
+  "loop_rate": 0.0152,
+  "overthinking_error_share_of_errors": 0.0588,
+  "wall_seconds": 539.7,
+  "tokens_per_second": 6209.6
+}
