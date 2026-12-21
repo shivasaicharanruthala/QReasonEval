@@ -605,9 +605,6 @@ For a sub-4-bit reasoning model, report accuracy, generated tokens and their tra
 
 Shortening a quantized model’s reasoning is not the same as repairing it. On R1-Distill-1.5B under 3-bit AWQ, budget forcing and directional attenuation recover approximately two thirds of the accuracy gap. On Qwen3-1.7B the budget yields a small, statistically inconclusive gain (+3.0 points) and the edit reduces accuracy by 17.2 points, while budget forcing on R1-Distill-7B shortens generation without an established accuracy improvement. Long quantized histories impair recovery even for a full-precision model, and removing their repeated and hedging content helps beyond removing text at random. Untreated accuracy varies by up to 33 points across the evaluated calibration draws, with substantially lower observed dispersion under several interventions, and the best-ranked intervention changes with the draw. Evaluations of low-bit reasoning models should therefore report accuracy recovery, reasoning length and calibration robustness separately, with absolute differences, several calibration draws and problem-level statistics.
 
-\section*{Use of generative AI tools}
-An AI assistant (Claude, Anthropic) was used extensively in this work: to write and debug the experiment and analysis code, to launch and monitor experiments on rented GPU instances, to compute the reported statistics, to draft and revise the manuscript, and to check references and reported numbers against the saved results. The author directed the research, reviewed the code, results and text, and takes full responsibility for the content of this paper, including any errors. All reported numbers can be regenerated from the released per-problem records and analysis scripts.
-
 \bibliography{refs}
 \bibliographystyle{tmlr}
 
