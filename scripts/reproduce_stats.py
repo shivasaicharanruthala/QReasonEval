@@ -589,7 +589,8 @@ _pids = sorted(set.intersection(*[set(v) for v in _D.values()]))
 def _arr(c, k, i): return np.array([_D[c][p][k][i] for p in _pids], float)
 _W = {'nominal (1/3 each)': lambda c, i: (_arr(c, 's0', i) + _arr(c, 's1_0', i) + _arr(c, 's1_1', i)) / 3,
       'equal-seed (seed 0: 1/2, seed-1 copies: 1/4 each)': lambda c, i: 0.5 * _arr(c, 's0', i) + 0.25 * (_arr(c, 's1_0', i) + _arr(c, 's1_1', i)),
-      'one copy per seed (seed 0, first seed-1 copy)': lambda c, i: 0.5 * (_arr(c, 's0', i) + _arr(c, 's1_0', i))}
+      'one copy per seed (seed 0, first seed-1 copy)': lambda c, i: 0.5 * (_arr(c, 's0', i) + _arr(c, 's1_0', i)),
+      'one copy per seed (seed 0, second seed-1 copy)': lambda c, i: 0.5 * (_arr(c, 's0', i) + _arr(c, 's1_1', i))}
 _rng = np.random.default_rng(0); _n = len(_pids); _idx = _rng.integers(0, _n, (10000, _n))
 for name, f in _W.items():
     acc = {c: f(c, 0) * 100 for c in _conds}; tok = {c: f(c, 1) for c in _conds}
