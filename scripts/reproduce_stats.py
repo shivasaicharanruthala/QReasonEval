@@ -566,3 +566,45 @@ for name,wb,we,ac in [('all pairs (as reported)',w_all('budget'),w_all('editbudg
     ex=c-(a+b)/2
     bs=[ex[rng.integers(0,len(ex),len(ex))].mean() for _ in range(10000)]
     print(name,'within budget %.3f within edit+budget %.3f across %.3f excess %.3f CI [%.3f, %.3f]'%(a.mean(),b.mean(),c.mean(),ex.mean(),*np.percentile(bs,[2.5,97.5])))
+
+# ---- seed-weighting sensitivity (added in revision; see paper Section 5.2)
+print('\n===== seed-weighting sensitivity of the main comparison =====')
+import gzip, json, collections
+import numpy as np
+_rows = [json.loads(l) for l in gzip.open('data/per_problem.jsonl.gz', 'rt')]
+_pref = 'math500_r1-distill-qwen-1.5b_'
+_conds = {'none': 'awq3_noedit_plain', 'budget': 'awq3_noedit_plain-bf8192', 'edit': 'awq3_awq3_proj_L14-26_a0.5_plain',
+          'editbudget': 'awq3_awq3_proj_L14-26_a0.5_plain-bf8192', 'penalty': 'awq3_noedit_mp3',
+          'bf16': 'bf16_noedit_plain', 'bf16_budget': 'bf16_noedit_plain-bf8192', 'bf16_edit': 'bf16_bf16_proj_L14-26_a0.5_plain'}
+_D = {}
+for c, stem in _conds.items():
+    d = collections.defaultdict(dict)
+    for r in _rows:
+        if r.get('run') == _pref + stem + '_s0':
+            d[r['problem_id']]['s0'] = (r['correct'], r['total_tokens'])
+        if r.get('run') == _pref + stem + '_s1k2':
+            d[r['problem_id']]['s1_%d' % r['sample']] = (r['correct'], r['total_tokens'])
+    _D[c] = {p: v for p, v in d.items() if len(v) == 3}
+_pids = sorted(set.intersection(*[set(v) for v in _D.values()]))
+def _arr(c, k, i): return np.array([_D[c][p][k][i] for p in _pids], float)
+_W = {'nominal (1/3 each)': lambda c, i: (_arr(c, 's0', i) + _arr(c, 's1_0', i) + _arr(c, 's1_1', i)) / 3,
+      'equal-seed (seed 0: 1/2, seed-1 copies: 1/4 each)': lambda c, i: 0.5 * _arr(c, 's0', i) + 0.25 * (_arr(c, 's1_0', i) + _arr(c, 's1_1', i)),
+      'one copy per seed (seed 0, first seed-1 copy)': lambda c, i: 0.5 * (_arr(c, 's0', i) + _arr(c, 's1_0', i))}
+_rng = np.random.default_rng(0); _n = len(_pids); _idx = _rng.integers(0, _n, (10000, _n))
+for name, f in _W.items():
+    acc = {c: f(c, 0) * 100 for c in _conds}; tok = {c: f(c, 1) for c in _conds}
+    d = acc['editbudget'] - acc['budget']; bs = d[_idx].mean(1)
+    R = {c: (acc[c].mean() - acc['none'].mean()) / (acc['bf16'].mean() - acc['none'].mean()) for c in ('budget', 'edit', 'editbudget', 'penalty')}
+    S = {c: 1 - tok[c].mean() / tok['none'].mean() for c in ('budget', 'edit', 'editbudget', 'penalty')}
+    print(name, '| accuracy', {c: round(acc[c].mean(), 1) for c in _conds},
+          '| edit+budget minus budget %.3f, bootstrap 90%% CI [%.3f, %.3f]' % (d.mean(), *np.percentile(bs, [5, 95])),
+          '| R', {k: round(v, 3) for k, v in R.items()}, '| S', {k: round(v, 3) for k, v in S.items()})
+_maj = lambda c: {p: sum(_D[c][p][k][0] for k in ('s0', 's1_0', 's1_1')) >= 2 for p in _pids}
+_mb, _me = _maj('budget'), _maj('editbudget')
+_ch = [p for p in _pids if _mb[p] != _me[p]]
+_pair = lambda c, p: _D[c][p]['s1_0'][0] == _D[c][p]['s1_1'][0] and _D[c][p]['s1_0'][0] != _D[c][p]['s0'][0]
+print('majority changes', len(_ch), '; seed-1 pair outvotes seed 0 in at least one condition:', sum(1 for p in _ch if _pair('budget', p) or _pair('editbudget', p)))
+_eb = lambda c: {p: 0.5 * _D[c][p]['s0'][0] + 0.25 * (_D[c][p]['s1_0'][0] + _D[c][p]['s1_1'][0]) for p in _pids}
+_b1, _e1 = _eb('budget'), _eb('editbudget')
+print('equal-seed transitions: to solved', sum(1 for p in _pids if _b1[p] < 0.5 < _e1[p]), ', to unsolved', sum(1 for p in _pids if _e1[p] < 0.5 < _b1[p]),
+      ', problems with a tied score in either condition', sum(1 for p in _pids if _b1[p] == 0.5 or _e1[p] == 0.5))
