@@ -85,7 +85,7 @@ When Calibration Data Matter \citep{calib2026} & Task-informed calibration data 
 \end{tabularx}
 \end{table}
 
-We make no claim to be first to observe calibration sensitivity, the benefit of removing redundancy, or loops inherited from compressed prefixes; the contribution is the controlled comparisons and the relations between them.
+Table~\ref{tab:0} summarizes how this paper relates to the closest prior work. We make no claim to be first to observe calibration sensitivity, the benefit of removing redundancy, or loops inherited from compressed prefixes; the contribution is the controlled comparisons and the relations between them.
 
 \section{Experimental setup}\label{sec:experimental-setup}
 
@@ -108,7 +108,7 @@ Qwen3-1.7B, thinking mode & second family & AWQ-3 \\
 \end{tabular}
 \end{table}
 
-Weights are quantized with the Quantized-Reasoning-Models code of \citet{liu2025}: group size 128, asymmetric, simulated (fake-quantized weights stored in BF16). AWQ is calibrated on 128 Pile sequences of 512 tokens, as in \citet{lotfi2026}; GPTQ on 256 self-generated NuminaMath reasoning traces of 2,048 tokens. GPTQ therefore receives eight times as many calibration tokens (524,288 vs 65,536), from a different domain and at a different sequence length; AWQ–GPTQ differences in this paper characterize the two evaluated pipelines and do not isolate the effect of the quantization algorithm. The AWQ calibration draw is the shuffle seed of the calibration set (default 42; we add draws 1–4). Evaluating Qwen3 required a two-line compatibility patch registering its decoder classes with the AWQ code. Generation uses vLLM \citep{kwon2023} with temperature 0.6 and top-p 0.95. Unconstrained runs are limited to 32,768 generated tokens in total (thinking and answer together); budget-forced runs instead stop thinking at the budget and then allow an answer of up to 2,048 tokens.
+Table~\ref{tab:MODELS} lists the models and quantizations. Weights are quantized with the Quantized-Reasoning-Models code of \citet{liu2025}: group size 128, asymmetric, simulated (fake-quantized weights stored in BF16). AWQ is calibrated on 128 Pile sequences of 512 tokens, as in \citet{lotfi2026}; GPTQ on 256 self-generated NuminaMath reasoning traces of 2,048 tokens. GPTQ therefore receives eight times as many calibration tokens (524,288 vs 65,536), from a different domain and at a different sequence length; AWQ–GPTQ differences in this paper characterize the two evaluated pipelines and do not isolate the effect of the quantization algorithm. The AWQ calibration draw is the shuffle seed of the calibration set (default 42; we add draws 1–4). Evaluating Qwen3 required a two-line compatibility patch registering its decoder classes with the AWQ code. Generation uses vLLM \citep{kwon2023} with temperature 0.6 and top-p 0.95. Unconstrained runs are limited to 32,768 generated tokens in total (thinking and answer together); budget-forced runs instead stop thinking at the budget and then allow an answer of up to 2,048 tokens.
 
 \subsection{Benchmarks and grading}\label{sec:benchmarks-and-grading}
 
@@ -141,7 +141,7 @@ We summarize an intervention by the share R of the accuracy gap it recovers and 
 \end{equation}
 
 
-\textbf{Tests.} For task-accuracy comparisons, problems are the unit of statistical analysis; when several generations are available, outcomes are averaged within each problem before testing. Calibration variability (Section~7) and checkpoint-level correlations (Section~8) use the units described in those sections. Single-sample comparisons use exact two-sided McNemar tests \citep{mcnemar1947}. Multi-sample comparisons use two-sided paired sign-flip permutation tests on per-problem mean differences. With B permutations, of which c give an absolute mean difference at least as large as the observed one, p = (c + 1)/(B + 1), so the smallest attainable p is 1/(B + 1). We use B = 4,000 for the multi-sample comparisons in the main family (minimum p = 1/4001 $\approx$ 2.5\ensuremath{\times 10^{-4}}; exact McNemar p-values have no such floor), 10,000 for the history-repair contrasts and 20,000 for the exploratory AIME comparisons of Section~5.4. Confidence intervals are percentile bootstrap intervals over problems (5,000 resamples in the history, restoration and calibration analyses; 10,000 for Table~\ref{tab:3}). All stochastic procedures in the analysis scripts use NumPy’s default generator with fixed seeds. Each reported number comes from one canonical output: for comparisons in the main family, the values in Appendix~B.
+\textbf{Tests.} For task-accuracy comparisons, problems are the unit of statistical analysis; when several generations are available, outcomes are averaged within each problem before testing. Calibration variability (Section~7) and checkpoint-level correlations (Section~8) use the units described in those sections. Table~\ref{tab:S} summarizes the statistical protocol for each experiment. Single-sample comparisons use exact two-sided McNemar tests \citep{mcnemar1947}. Multi-sample comparisons use two-sided paired sign-flip permutation tests on per-problem mean differences. With B permutations, of which c give an absolute mean difference at least as large as the observed one, p = (c + 1)/(B + 1), so the smallest attainable p is 1/(B + 1). We use B = 4,000 for the multi-sample comparisons in the main family (minimum p = 1/4001 $\approx$ 2.5\ensuremath{\times 10^{-4}}; exact McNemar p-values have no such floor), 10,000 for the history-repair contrasts and 20,000 for the exploratory AIME comparisons of Section~5.4. Confidence intervals are percentile bootstrap intervals over problems (5,000 resamples in the history, restoration and calibration analyses; 10,000 for Table~\ref{tab:3}). All stochastic procedures in the analysis scripts use NumPy’s default generator with fixed seeds. Each reported number comes from one canonical output: for comparisons in the main family, the values in Appendix~B.
 
 \textbf{Sampling.} Single-sample runs use seed 0. Multi-sample runs repeat each prompt in one vLLM batch with a shared per-request seed, so their copies are not independently seeded: the three-sample MATH-500 comparison combines the seed-0 generation with two copies drawn under seed 1, and AIME uses four copies under seed 0. Across conditions, 30--64\% of uncapped MATH-500 generation pairs sharing a seed have identical length and extracted answer (Appendix~D). We aggregate generations within each problem before testing, so intervals describe variation across problems under this sampling procedure; they do not establish robustness across independent decoding runs. Section~5.2 reports equal-seed and one-copy-per-seed sensitivity analyses, and analyses of individual samples use only pairs drawn with different seeds. Prefix-switching continuations use seed 1. History-repair experiments use four separately seeded BF16 continuations (seeds 1–4) and one AWQ-3 continuation (seed 1), as detailed in Appendix~D.
 
@@ -174,7 +174,7 @@ Qwen3-1.7B, R1-Distill-7B & 500 & 1 & exact McNemar & exploratory \\
 
 \section{Characterizing quantization-induced overthinking}\label{sec:characterizing-quantization-in}
 
-At 3 bits, AWQ turns the 1.5B model into one that frequently reaches the generation limit: accuracy falls 57 points and 63\% of answers hit the 32k cap. GPTQ-3 loses 10 points with little extra length. The effect shrinks with scale and differs by family.
+At 3 bits, AWQ turns the 1.5B model into one that frequently reaches the generation limit: accuracy falls 57 points and 63\% of answers hit the 32k cap. GPTQ-3 loses 10 points with a modest increase in length (6.7k vs 5.6k tokens). The effect shrinks with scale and differs by family.
 
 \begin{table}[t]
 \centering
@@ -331,7 +331,7 @@ Edit applied when a loop fires & 25.8 & 19.9k & 42.2 \\
 \end{tabular}
 \end{table}
 
-All evaluated interventions applied after prolonged or repetitive reasoning begins (loop-triggered or gated edit, calibrated loop-stop, answer-repeat stopping) does worse than a plain early budget, and the edit applied after 8k tokens reaches 42.8\%, against 64.8\% for the same edit applied from the first token and 66.0\% for the 8k budget (gated edit vs budget: $-$23.2 points, p < \ensuremath{1\times 10^{-6}}, significant after Holm). Section~6 offers a plausible explanation for the limited effectiveness of late interventions.
+All evaluated interventions applied after prolonged or repetitive reasoning begins (loop-triggered or gated edit, calibrated loop-stop, answer-repeat stopping) do worse than a plain early budget, and the edit applied after 8k tokens reaches 42.8\%, against 64.8\% for the same edit applied from the first token and 66.0\% for the 8k budget (gated edit vs budget: $-$23.2 points, p < \ensuremath{1\times 10^{-6}}, significant after Holm). Section~6 offers a plausible explanation for the limited effectiveness of late interventions.
 
 \textbf{Shortest-of-three selection.} short-m@k \citep{hassid2025} samples k traces in parallel, stops once the first m have finished and takes a majority vote over their answers; short-1@k keeps the answer of the first to finish. We simulate short-1@3 from the three samples of Table~\ref{tab:3}: the answer of the shortest sample that closed its thinking, or a failure if none did. Without intervention it raises AWQ-3 from 28.9\% to 47.4\%, but the selected trace (or, where no sample closed its thinking, the longest sample) averages 17.6k tokens; counting all three candidates until the selected one finishes, or all three in full where none closes, costs about 52k generated tokens per problem. The budget-only baseline uses 7.1k tokens per generation and reaches 65.4\% when averaged over the three generations of Table~\ref{tab:3}. Selection combines with the other interventions: short-1@3 gives 67.4\% with the budget, 71.6\% with the edit and 69.4\% with edit + budget, and 87.4\% for BF16. These three-candidate estimates should be compared with one another, not with the single-sample rows above. Since two candidates share a sampling seed, performance with three independently seeded candidates remains uncertain and could be better or worse than observed here.
 
@@ -347,7 +347,7 @@ Of the 34 comparisons in the main family, 16 are significant at 0.05 before corr
 
 \subsection{Cross-model results}\label{sec:cross-model-results}
 
-\textbf{Qwen3-1.7B.} AWQ-3 Qwen3-1.7B frequently reaches the generation limit (27.6\% of answers vs 0.4\% in BF16) and accuracy falls from 91.4\% to 44.8\% (p = \ensuremath{5\times 10^{-66}}).
+\textbf{Qwen3-1.7B.} AWQ-3 Qwen3-1.7B frequently reaches the generation limit (27.6\% of answers vs 0.4\% in BF16) and accuracy falls from 91.4\% to 44.8\% (p = \ensuremath{5\times 10^{-66}}; Table~\ref{tab:5}).
 
 \begin{table}[t]
 \centering
@@ -470,7 +470,7 @@ Variability across draws of AWQ’s 128 calibration sequences can approach the m
 
 \subsection{Five draws, five conditions}\label{sec:five-draws-five-conditions}
 
-We quantized the 1.5B model with five calibration draws (seeds 42, 1, 2, 3, 4) and ran each condition on the first 200 MATH-500 problems, one sample per problem. The edit uses the direction built on draw 42 for all draws.
+We quantized the 1.5B model with five calibration draws (seeds 42, 1, 2, 3, 4) and ran each condition on the first 200 MATH-500 problems, one sample per problem (Table~\ref{tab:7}). The edit uses the direction built on draw 42 for all draws.
 
 \begin{figure}[t]
 \centering
@@ -550,11 +550,11 @@ AWQ-3, draw 42 & 77.1 & 1.711 & 30.0 \\
 \end{tabular}
 \end{table}
 
-WikiText perplexity misranks these checkpoints: GPTQ-3 has the worst perplexity and the third-best accuracy, and among the restored checkpoints, the model with layers 1–13 restored has the lowest perplexity and the worst accuracy. Across all nine checkpoints its Spearman correlation with accuracy is $-$0.42 (exact permutation p = 0.27). Reasoning-trace perplexity is more strongly associated with accuracy ($-$0.87, p = 0.005). This association weakens substantially when the three unrestored AWQ-3 draws are excluded ($-$0.54, p = 0.30, n = 6; WikiText +0.09, p = 0.92), so it is driven partly by the separation between checkpoint groups. Reasoning-trace perplexity is measured on BF16’s own correct traces, which favors checkpoints close to BF16, and the nine checkpoints share one base model, so these correlations are not evidence for a general-purpose predictor. (Using the 500-problem runs’ first 200 problems for the two fixed restoration sets, 72.5\% and 51.0\%, leaves both rank correlations unchanged.) WikiText-2 perplexity follows the GPTQ protocol: the raw test split joined with blank lines, tokenized with each model’s tokenizer in one pass, scored in non-overlapping 2,048-token windows, mean negative log-likelihood over all predicted tokens; reasoning-trace perplexity uses the same procedure on BF16’s correct MATH-500 traces.
+WikiText perplexity misranks these checkpoints (Table~\ref{tab:8}): GPTQ-3 has the worst perplexity and the third-best accuracy, and among the restored checkpoints, the model with layers 1–13 restored has the lowest perplexity and the worst accuracy. Across all nine checkpoints its Spearman correlation with accuracy is $-$0.42 (exact permutation p = 0.27). Reasoning-trace perplexity is more strongly associated with accuracy ($-$0.87, p = 0.005). This association weakens substantially when the three unrestored AWQ-3 draws are excluded ($-$0.54, p = 0.30, n = 6; WikiText +0.09, p = 0.92), so it is driven partly by the separation between checkpoint groups. Reasoning-trace perplexity is measured on BF16’s own correct traces, which favors checkpoints close to BF16, and the nine checkpoints share one base model, so these correlations are not evidence for a general-purpose predictor. (Using the 500-problem runs’ first 200 problems for the two fixed restoration sets, 72.5\% and 51.0\%, leaves both rank correlations unchanged.) WikiText-2 perplexity follows the GPTQ protocol: the raw test split joined with blank lines, tokenized with each model’s tokenizer in one pass, scored in non-overlapping 2,048-token windows, mean negative log-likelihood over all predicted tokens; reasoning-trace perplexity uses the same procedure on BF16’s correct MATH-500 traces.
 
 \subsection{Edit versus restoration}\label{sec:edit-versus-restoration}
 
-The rank-1 edit halves one direction’s component in the outputs of 26 matrices and recovers about two thirds of the gap on R1-Distill-1.5B; restoring 13 whole layers recovers 37–85\%, and restoring the last layer 45\%. Of these, the edit changes the fewest stored coefficients (one rank-1 factor pair for each of 26 matrices), but it does not transfer to Qwen3 (Section~5.6); we did not compare runtime cost. Restoration is a measurement tool rather than a deployable fix: it returns 13 of 28 transformer layers (46\% of the quantized linear weights) to 16 bits for a 13-layer set, and 1 of 28 (3.6\%) for the last layer alone, which in theory raises quantized-weight storage by roughly 14–16\% (depending on whether group scales are counted); we did not measure memory or latency.
+The rank-1 edit halves one direction’s component in the outputs of 26 matrices and recovers about two thirds of the gap on R1-Distill-1.5B; restoring 13 whole layers recovers 37–85\%, and restoring the last layer 45\%. Of these, the edit changes the fewest stored coefficients (one rank-1 factor pair for each of 26 matrices), but it does not transfer to Qwen3 (Section~5.6); we did not compare runtime cost. Restoration is a measurement tool rather than a deployable fix: it returns 13 of 28 transformer layers (46\% of the quantized linear weights) to 16 bits for a 13-layer set, and 1 of 28 (3.6\%) for the last layer alone. In theory this raises quantized-weight storage by roughly 14–16\% for the last layer alone and roughly threefold for a 13-layer set (depending on whether group scales are counted); we did not measure memory or latency.
 
 \section{Discussion and limitations}\label{sec:discussion-and-limitations}
 
@@ -604,6 +604,9 @@ For a sub-4-bit reasoning model, report accuracy, generated tokens and their tra
 \section{Conclusion}\label{sec:conclusion}
 
 Shortening a quantized model’s reasoning is not the same as repairing it. On R1-Distill-1.5B under 3-bit AWQ, budget forcing and directional attenuation recover approximately two thirds of the accuracy gap. On Qwen3-1.7B the budget yields a small, statistically inconclusive gain (+3.0 points) and the edit reduces accuracy by 17.2 points, while budget forcing on R1-Distill-7B shortens generation without an established accuracy improvement. Long quantized histories impair recovery even for a full-precision model, and removing their repeated and hedging content helps beyond removing text at random. Untreated accuracy varies by up to 33 points across the evaluated calibration draws, with substantially lower observed dispersion under several interventions, and the best-ranked intervention changes with the draw. Evaluations of low-bit reasoning models should therefore report accuracy recovery, reasoning length and calibration robustness separately, with absolute differences, several calibration draws and problem-level statistics.
+
+\section*{Use of generative AI tools}
+An AI assistant (Claude, Anthropic) was used to help generate the experiment and analysis code. The author reviewed the code and takes full responsibility for the content of this paper.
 
 \bibliography{refs}
 \bibliographystyle{tmlr}
@@ -677,7 +680,7 @@ Shortening a quantized model’s reasoning is not the same as repairing it. On R
 
 All comparisons in the main family, with raw and Holm-adjusted p-values ($\alpha$ = 0.05). Single-sample comparisons use exact McNemar tests; multi-sample comparisons use sign-flip permutation tests on per-problem means, whose p-values are floored near \ensuremath{2.5\times 10^{-4}} by the number of permutations. Sixteen are significant before correction and 8 after.
 
-\begin{table}[t]
+\begin{table}[H]
 \centering
 \footnotesize\setlength{\tabcolsep}{3pt}
 \caption{All 34 comparisons in the main family, with raw and Holm-adjusted p-values ($\alpha = 0.05$). $^{\dagger}$Minimum attainable Monte Carlo p-value with 4,000 permutations (1/4001); McNemar p-values are exact. $^{\ddagger}$Significant at 0.05 before Holm correction but not after. Penalty rows use $\lambda$ = 3, except AWQ-4 and GPTQ-4 ($\lambda$ = 1; Appendix~D).}\label{tab:holm}
