@@ -1,0 +1,226 @@
+\begin{thebibliography}{29}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Alimaskina et~al.(2026)Alimaskina, Rudas, Shveykin, Molodtsov,
+  Vasiliev, and Beznosikov]{alimaskina2026}
+Ekaterina Alimaskina, Darya Rudas, Denis Shveykin, Gleb Molodtsov, Pavel
+  Vasiliev, and Aleksandr Beznosikov.
+\newblock Extreme low-bit inference in reasoning models: Failure modes and
+  targeted recovery.
+\newblock \emph{arXiv preprint arXiv:2606.02011}, 2026.
+
+\bibitem[Arditi et~al.(2024)Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee,
+  and Nanda]{arditi2024}
+Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, Nina Panickssery, Wes
+  Gurnee, and Neel Nanda.
+\newblock Refusal in language models is mediated by a single direction.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2024.
+
+\bibitem[Bao et~al.(2026)Bao, Yan, Zhang, Chen, Zhang, and Zhang]{ratio2026}
+Chengzhu Bao, Xianglong Yan, Tianao Zhang, Jiaqi Chen, Shaoqiu Zhang, and Yulun
+  Zhang.
+\newblock {RATIO}: Reasoning analysis and token-level inference optimization
+  for quantized reasoning models.
+\newblock \emph{arXiv preprint arXiv:2609.39801}, 2026.
+
+\bibitem[Chen et~al.(2026)Chen, Liu, Wang, Shao, Li, Wang, Qiu, Li, Liu, and
+  Cheng]{opd2026}
+Yuanteng Chen, Zhilei Liu, Peisong Wang, Yuantian Shao, Chuangyi Li, Weining
+  Wang, Shuang Qiu, Gang Li, Jing Liu, and Jian Cheng.
+\newblock Train where the quantized model goes: On-policy distillation for
+  low-bit reasoning.
+\newblock \emph{arXiv preprint arXiv:2609.26708}, 2026.
+
+\bibitem[Choi et~al.(2025)Choi, Lee, Tack, Song, Dingliwal, Jayanthi, Ganesh,
+  Shin, Galstyan, and Bodapati]{choi2025}
+Daewon Choi, Jimin Lee, Jihoon Tack, Woomin Song, Saket Dingliwal,
+  Sai~Muralidhar Jayanthi, Bhavana Ganesh, Jinwoo Shin, Aram Galstyan, and
+  Sravan~Babu Bodapati.
+\newblock Think clearly: Improving reasoning via redundant token pruning.
+\newblock In \emph{Findings of the Association for Computational Linguistics:
+  EMNLP 2025}, pp.\  21437--21451, 2025.
+\newblock \doi{10.18653/v1/2025.findings-emnlp.1169}.
+
+\bibitem[Cobbe et~al.(2021)Cobbe, Kosaraju, Bavarian, Chen, Jun, Kaiser,
+  Plappert, Tworek, Hilton, Nakano, Hesse, and Schulman]{cobbe2021}
+Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian, Mark Chen, Heewoo Jun, Lukasz
+  Kaiser, Matthias Plappert, Jerry Tworek, Jacob Hilton, Reiichiro Nakano,
+  Christopher Hesse, and John Schulman.
+\newblock Training verifiers to solve math word problems.
+\newblock \emph{arXiv preprint arXiv:2110.14168}, 2021.
+
+\bibitem[Felicio(2026)]{felicio2026}
+Beatriz~Almeida Felicio.
+\newblock How compression breaks long chain-of-thought: Collapse, dilation and
+  non-termination.
+\newblock \emph{arXiv preprint arXiv:2612.11997}, 2026.
+
+\bibitem[Frantar et~al.(2023)Frantar, Ashkboos, Hoefler, and
+  Alistarh]{frantar2023}
+Elias Frantar, Saleh Ashkboos, Torsten Hoefler, and Dan Alistarh.
+\newblock {GPTQ}: Accurate post-training quantization for generative
+  pre-trained transformers.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2023.
+
+\bibitem[Guo et~al.(2025)Guo, Yang, Zhang, Song, Wang, et~al.]{deepseek2025}
+Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Peiyi Wang, et~al.
+\newblock {DeepSeek-R1} incentivizes reasoning in {LLMs} through reinforcement
+  learning.
+\newblock \emph{Nature}, 645\penalty0 (8081):\penalty0 633--638, 2025.
+\newblock \doi{10.1038/s41586-025-09422-z}.
+\newblock Preprint: arXiv:2501.12948.
+
+\bibitem[Hassid et~al.(2025)Hassid, Synnaeve, Adi, and Schwartz]{hassid2025}
+Michael Hassid, Gabriel Synnaeve, Yossi Adi, and Roy Schwartz.
+\newblock Don't overthink it. {P}referring shorter thinking chains for improved
+  {LLM} reasoning.
+\newblock \emph{arXiv preprint arXiv:2505.17813}, 2025.
+
+\bibitem[Hendrycks et~al.(2021)Hendrycks, Burns, Kadavath, Arora, Basart, Tang,
+  Song, and Steinhardt]{hendrycks2021}
+Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart, Eric
+  Tang, Dawn Song, and Jacob Steinhardt.
+\newblock Measuring mathematical problem solving with the {MATH} dataset.
+\newblock In \emph{NeurIPS Datasets and Benchmarks Track}, 2021.
+
+\bibitem[Holm(1979)]{holm1979}
+Sture Holm.
+\newblock A simple sequentially rejective multiple test procedure.
+\newblock \emph{Scandinavian Journal of Statistics}, 6\penalty0 (2):\penalty0
+  65--70, 1979.
+\newblock URL \url{https://www.jstor.org/stable/4615733}.
+
+\bibitem[Hu et~al.(2022)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen]{hu2022}
+Edward~J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean
+  Wang, Lu~Wang, and Weizhu Chen.
+\newblock {LoRA}: Low-rank adaptation of large language models.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2022.
+
+\bibitem[Jiang et~al.(2026)Jiang, Chen, and Tian]{calib2026}
+Yehong Jiang, Yen-Kuang Chen, and Xinmin Tian.
+\newblock When calibration data matter in sub-4-bit language model
+  quantization.
+\newblock \emph{arXiv preprint arXiv:2611.11079}, 2026.
+\newblock Accepted to NeurIPS 2026.
+
+\bibitem[Kwon et~al.(2023)Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang,
+  and Stoica]{kwon2023}
+Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody~Hao Yu,
+  Joseph~E. Gonzalez, Hao Zhang, and Ion Stoica.
+\newblock Efficient memory management for large language model serving with
+  {PagedAttention}.
+\newblock In \emph{Proceedings of the 29th Symposium on Operating Systems
+  Principles (SOSP)}, pp.\  611--626, 2023.
+\newblock \doi{10.1145/3600006.3613165}.
+
+\bibitem[Lightman et~al.(2023)Lightman, Kosaraju, Burda, Edwards, Baker, Lee,
+  Leike, Schulman, Sutskever, and Cobbe]{lightman2023}
+Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy
+  Lee, Jan Leike, John Schulman, Ilya Sutskever, and Karl Cobbe.
+\newblock Let's verify step by step.
+\newblock \emph{arXiv preprint arXiv:2305.20050}, 2023.
+
+\bibitem[Lin et~al.(2024)Lin, Tang, Tang, Yang, Chen, Wang, Xiao, Dang, Gan,
+  and Han]{lin2024}
+Ji~Lin, Jiaming Tang, Haotian Tang, Shang Yang, Wei-Ming Chen, Wei-Chen Wang,
+  Guangxuan Xiao, Xingyu Dang, Chuang Gan, and Song Han.
+\newblock {AWQ}: Activation-aware weight quantization for {LLM} compression and
+  acceleration.
+\newblock In \emph{Proceedings of Machine Learning and Systems (MLSys)}, 2024.
+
+\bibitem[Liu et~al.(2025)Liu, Sun, Zhang, Bai, Yu, Yu, Yuan, and Hou]{liu2025}
+Ruikang Liu, Yuxuan Sun, Manyi Zhang, Haoli Bai, Xianzhi Yu, Tiezheng Yu, Chun
+  Yuan, and Lu~Hou.
+\newblock Quantization hurts reasoning? {An} empirical study on quantized
+  reasoning models.
+\newblock In \emph{Second Conference on Language Modeling (COLM 2025)}, pp.\
+  6092--6116, 2025.
+\newblock \doi{10.52202/087201-0232}.
+
+\bibitem[Lotfi et~al.(2026)Lotfi, Kirichenko, Li, and Liu]{lotfi2026}
+Sanae Lotfi, Polina Kirichenko, Steven Li, and Zechun Liu.
+\newblock Quantized reasoning models think they need to think longer, but they
+  do not.
+\newblock \emph{arXiv preprint arXiv:2606.00206}, 2026.
+\newblock Oral presentation, NeurIPS 2026,
+  \url{https://neurips.cc/virtual/2026/oral/151669}.
+
+\bibitem[Ma et~al.(2025)Ma, He, Snell, Griggs, Min, and Zaharia]{ma2025}
+Wenjie Ma, Jingxuan He, Charlie Snell, Tyler Griggs, Sewon Min, and Matei
+  Zaharia.
+\newblock Reasoning models can be effective without thinking.
+\newblock \emph{arXiv preprint arXiv:2504.09858}, 2025.
+
+\bibitem[McNemar(1947)]{mcnemar1947}
+Quinn McNemar.
+\newblock Note on the sampling error of the difference between correlated
+  proportions or percentages.
+\newblock \emph{Psychometrika}, 12\penalty0 (2):\penalty0 153--157, 1947.
+\newblock \doi{10.1007/BF02295996}.
+
+\bibitem[Muennighoff et~al.(2025)Muennighoff, Yang, Shi, Li, Fei-Fei,
+  Hajishirzi, Zettlemoyer, Liang, Cand{\`e}s, and Hashimoto]{muennighoff2025}
+Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang~Lisa Li, Li~Fei-Fei,
+  Hannaneh Hajishirzi, Luke Zettlemoyer, Percy Liang, Emmanuel Cand{\`e}s, and
+  Tatsunori Hashimoto.
+\newblock s1: Simple test-time scaling.
+\newblock \emph{arXiv preprint arXiv:2501.19393}, 2025.
+
+\bibitem[Nguyen et~al.(2026)Nguyen, Lan, Fu, Le, and Lu]{toreason2026}
+Minh-Anh Nguyen, Nguyen T.~Ha Lan, Xiyan Fu, Dung~D. Le, and Wei Lu.
+\newblock To reason but not to stop: Understanding and recovering pruned large
+  reasoning models.
+\newblock \emph{arXiv preprint arXiv:2610.19934}, 2026.
+
+\bibitem[{Qwen Team}(2025)]{qwen3}
+{Qwen Team}.
+\newblock {Qwen3} technical report.
+\newblock \emph{arXiv preprint arXiv:2505.09388}, 2025.
+
+\bibitem[Ruan et~al.(2026)Ruan, Chen, Zhao, Guo, and Qin]{recap2026}
+Chi Ruan, Yujie Chen, Zixiang Zhao, Jingcai Guo, and Haotong Qin.
+\newblock {RECAP}: Calibrating low-bit reasoning models on the history they
+  read.
+\newblock \emph{arXiv preprint arXiv:2610.15259}, 2026.
+
+\bibitem[Schuirmann(1987)]{schuirmann1987}
+Donald~J. Schuirmann.
+\newblock A comparison of the two one-sided tests procedure and the power
+  approach for assessing the equivalence of average bioavailability.
+\newblock \emph{Journal of Pharmacokinetics and Biopharmaceutics}, 15\penalty0
+  (6):\penalty0 657--680, 1987.
+\newblock \doi{10.1007/BF01068419}.
+
+\bibitem[Williams \& Aletras(2024)Williams and Aletras]{williams2024}
+Miles Williams and Nikolaos Aletras.
+\newblock On the impact of calibration data in post-training quantization and
+  pruning.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, pp.\  10100--10118,
+  Bangkok, Thailand, 2024. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2024.acl-long.544}.
+
+\bibitem[Zheng et~al.(2026{\natexlab{a}})Zheng, Xiong, Wu, Shen, Zhao, Chan,
+  Liu, Zhang, Shen, Liu, and Mao]{rightonq2026}
+Boyuan Zheng, Jing Xiong, Chenwei Wu, Hui Shen, Zesen Zhao, Hei Ting~Una Chan,
+  Xueshen Liu, Zhen Zhang, Liyue Shen, Zechun Liu, and Z.~Morley Mao.
+\newblock Right on {Q}: Recovering reasoning under quantization via
+  self-generated trajectories.
+\newblock \emph{arXiv preprint arXiv:2610.29378}, 2026{\natexlab{a}}.
+
+\bibitem[Zheng et~al.(2026{\natexlab{b}})Zheng, Ma, Liang, Xu, Huang, Chen, Mi,
+  and Wang]{zheng2026}
+Yilun Zheng, Dongyang Ma, Tian Liang, Jiahao Xu, Xinting Huang, Lihui Chen,
+  Haitao Mi, and Yan Wang.
+\newblock Free(): Learning to forget in malloc-only reasoning models.
+\newblock \emph{arXiv preprint arXiv:2602.08030}, 2026{\natexlab{b}}.
+
+\end{thebibliography}
